@@ -1,0 +1,8 @@
+ATTENDANCE SHEET - HALL H101 (Main Block A)
+======================================================================
+Roll No      Student Name         Dept       Seat         Signature   
+----------------------------------------------------------------------
+CS101        Aarav Verma          CSE        R1-C2        ________    
+CS102        Kabir Mehta          ECE        R1-C3        ________    
+CS103        Riya Sharma          CSE        R1-C1        ________    
+CS105        Ananya Gupta         IT         R2-C1        ________    
